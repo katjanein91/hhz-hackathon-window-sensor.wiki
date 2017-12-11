@@ -5,5 +5,9 @@
 * **Window/door magnet sensor**: Wireless magnet contact STM 250 (OEM)
 * **Temperature sensore**: NodOn-STP - 2-1-03 EnOcean-Sensor
 
+# Architecture
+
+
+
 
  
