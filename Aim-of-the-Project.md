@@ -2,3 +2,5 @@ The Project goal is to provide a service for the facility manager, professors or
 * open windows or doors in Room 125
 * temperature in Room 125
 * movement in Room 125 
+
+The informations are displayed on a dashboard.
