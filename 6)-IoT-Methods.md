@@ -1,3 +1,3 @@
-# Develepment Method
+# Development Method
 
 # Design Principles
