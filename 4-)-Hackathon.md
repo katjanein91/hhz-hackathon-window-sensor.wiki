@@ -4,9 +4,9 @@
 First we downloaded and installed Raspbian Stetch (Version 4.9) on the SD card, the official supported operating system for our Raspberry Pi 3 Model B. 
 [Raspbian stretch download](https://www.raspberrypi.org/downloads/raspbian/)
 After that  we started the latest update of Raspian and Raspberry Pi firmware with:
-> sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install rpi-update> 
+`sudo apt-get update`
+`sudo apt-get upgrade`
+`sudo apt-get install rpi-update`
 ## Step 2
 We use USB Gateway 300
 
