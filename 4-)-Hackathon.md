@@ -33,6 +33,7 @@ You can now edit webapp/index.html to create your very own personal home automat
  
 ## Step 4 
 We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed.
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.pdf)
 
 
 # Problems
