@@ -39,6 +39,8 @@ This was implemented like that:
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard.JPG)
 Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
 
+## Step 5
+Furthermore 
 
 
 
