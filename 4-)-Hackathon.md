@@ -1,6 +1,6 @@
 # Implementation Steps
 
-## Step 1
+## Step 1 Configure Raspberri Pi
 First we downloaded and installed Raspbian Stetch (Version 4.9) on the SD card, the official supported operating system for our Raspberry Pi 3 Model B. 
 [Raspbian stretch download](https://www.raspberrypi.org/downloads/raspbian/)
 After that  we started the latest update of Raspian and Raspberry Pi firmware with:
@@ -9,7 +9,7 @@ After that  we started the latest update of Raspian and Raspberry Pi firmware wi
 * `sudo apt-get install rpi-update`
 * `sudo reboot`
 
-## Step 2
+## Step 2 Configure USB Gateway
 We use USB Gateway 300 and connected it to our Raspberry Pi. To check if the USB is available we executed
 * `lsusb`
 
@@ -17,12 +17,19 @@ Optional you can do a manual check with followin steps:
 * `sudo stty -F /dev/ttyUSB0 57600`
 * `sudo hexdump < /dev/ttyUSB0`
 
-## Step 3
-To read 
-
+## Step 3 Install node enocean server template
+We downloaded a template for a full enocean home auotmation server by cloning following repository:
+* `https://github.com/Holger-Will/node-enocean-server-template.git`
+than
+* `cd node-enocean-server-template`
+* `npm install`
+* `cd webapp`
+* `bower install`
+* `cd ..`
+* `node index.js`
+you now have a very rudimentary enocean telegram monitor, a generic switch and a generic dimmer.
+You can now edit webapp/index.html to create your very own personal home automation controller.
  
-
-
 
 # Problems
 
