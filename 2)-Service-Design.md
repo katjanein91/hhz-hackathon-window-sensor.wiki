@@ -24,3 +24,4 @@ We defined rules which causes events with our MQTT protocol:
 * If Time > 20:00 and Door is open -> Please close the door
 
 # Value Proposition
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition.PNG)
