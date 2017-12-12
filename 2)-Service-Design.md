@@ -23,5 +23,7 @@ We defined rules which causes events with our MQTT protocol:
 * If Temo < 18°C -> Msg: Switch on the heating system
 * If Time > 20:00 and Door is open -> Please close the door
 
+The connection and communication of devices with the combination of implemented rules provides following "Room Information Service for a facility manager" for example. In the following the "Value Proposition" of this service.
+
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition.PNG)
