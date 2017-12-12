@@ -22,3 +22,5 @@ We defined rules which causes events with our MQTT protocol:
 * If Temp > 27°C -> Msg: Switch off the heating system
 * If Temo < 18°C -> Msg: Switch on the heating system
 * If Time > 20:00 and Door is open -> Please close the door
+
+# Value Proposition
