@@ -5,7 +5,7 @@ Or the room reminds you to close the door, to protect the gadgets and staff in t
 Even better is, that the room helps you to manage its energy efficiency or even provides a comfortable room temperature for the following clases, by actions caused through sensor data.
 
 # Scenario
-
+![Scenario](hhz-hackathon-window-sensor/images/Scenario.png)
 
 # Rules
 We defined rules which causes events with our MQTT protocol:
