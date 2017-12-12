@@ -32,7 +32,9 @@ You now have a very rudimentary enocean telegram monitor, a generic switch and a
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
 ## Step 4 
-We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed.
+We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created.
+### Paper Prototype
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.PNG)
 
 
 
