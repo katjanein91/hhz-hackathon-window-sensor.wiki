@@ -11,7 +11,7 @@ We use USB Gateway 300
 # Problems
 
 ## Day 1
-* WLAN interface was not available
+* WLAN interface was not available because we first used EnOcean Pi TCM 310 GatewayCntroller
 * Reading temperature data was hard, because of missing description of respecting node js modul
 
 ## Day 2
