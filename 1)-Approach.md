@@ -14,3 +14,6 @@ The Project goal is to provide a service for the facility manager, professors or
 
 The Room 125 are equipped with 2 window sensores 1 door sensor and 1 temperature sensor. The data of the sensores are displayed on a dashboard. 
 
+# Organization
+
+
