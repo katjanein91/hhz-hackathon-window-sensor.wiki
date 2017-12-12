@@ -32,8 +32,11 @@ The Room Information Service supports the facility manager of HHZ doing his job 
 He always can be sure, if respective room is in the right status to any time, without checking it out personally. The service avoids following pains and provides following gains:
 ### Pains
 * Extra effort through physical check of room status like: open windows or unlocked door after class
-* Destroyed rooms caused by rain forgotten open windows
+* Destroyed rooms caused by rain and windows, which where be forgotten open
 * Waste of energy because of lights, which were not switched off
 
 ### Gains
-* 
+* Reliability of closed windows and doors through dashboard, which shows the status of the room
+* Minimum effort for manage and check room status
+
+
