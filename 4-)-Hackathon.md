@@ -32,6 +32,8 @@ You now have a very rudimentary enocean telegram monitor, a generic switch and a
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
 ## Step 4 
+We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed.
+
 
 # Problems
 
