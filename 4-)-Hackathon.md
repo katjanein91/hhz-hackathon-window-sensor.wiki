@@ -6,6 +6,7 @@ First we downloaded and installed Raspbian Stetch (Version 4.9), the official su
 ## Step 2
 
 
+
 # Problems
 
 ## Day 1
