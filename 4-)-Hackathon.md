@@ -8,16 +8,16 @@ After that  we started the latest update of Raspian and Raspberry Pi firmware wi
 * `sudo apt-get upgrade`
 * `sudo apt-get install rpi-update`
 * `sudo reboot`
+
 ## Step 2
 We use USB Gateway 300 and connected it to our Raspberry Pi. To check if the USB is available we executed
-* `lsusb` 
-
-## Step 3
-
+* `lsusb`
 
 Optional you can do a manual check with followin steps:
 * `sudo stty -F /dev/ttyUSB0 57600`
 * `sudo hexdump < /dev/ttyUSB0`
+
+## Step 3
 
 
  
