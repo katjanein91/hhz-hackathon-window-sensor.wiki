@@ -7,6 +7,7 @@ After that  we started the latest update of Raspian and Raspberry Pi firmware wi
 `sudo apt-get update`
 `sudo apt-get upgrade`
 `sudo apt-get install rpi-update`
+`sudo reboot`
 ## Step 2
 We use USB Gateway 300
 
