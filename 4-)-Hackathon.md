@@ -37,7 +37,9 @@ We created a Dashboard with HTML ans CSS to display relevant data like Temeratur
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.PNG)
 This was implemented like that:
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard.JPG)
-Our Dashboard can be opened from the HHZ with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
+Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
+
+
 
 
 
