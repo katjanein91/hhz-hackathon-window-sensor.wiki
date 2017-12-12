@@ -4,6 +4,7 @@
 # Used Hardware
 
 * **Controller**: Raspberry Pi 3 Model B
+
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Raspberri%20Pi.jpg)
 * **Gateway and Sensors**: EnOcean USB300 (868 MHz)
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/USBGateway.jpg)
