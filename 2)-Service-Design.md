@@ -5,7 +5,7 @@ Or the room reminds you to close the door, to protect the gadgets and staff in t
 Even better is, that the room helps you to manage its energy efficiency or even provides a comfortable room temperature for the following clases, by actions caused through sensor data.
 
 # Scenario
-![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Scenario.png)
+------------Platzhalter Scenario--------------------
 1. Magnet sensors at windows and the door send status, if window/door is open or close.
 2. Temperature sensor send actual room temperature.
 3. Motion sensors send information about, if anybody is in the room.
@@ -26,7 +26,7 @@ We defined rules which causes events with our MQTT protocol:
 The connection and communication of devices with the combination of implemented rules provides following "Room Information Service for a facility manager" for example. In the following the "Value Proposition" of this service.
 
 # Value Proposition
-![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition.PNG)
+----------Platzhalter VP-------------
 
 The Room Information Service supports the facility manager of HHZ doing his job reliable and comfortable.
 He always can be sure, if respective room is in the right status to any time, without checking it out personally. The service avoids following pains and provides following gains:
