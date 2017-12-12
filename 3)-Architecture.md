@@ -10,7 +10,7 @@
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/33214a1b6618e821fbdd1be4ab47248e35a52a2c/images/51whL9owesL._SY492_.jpg)
 
 # Architecture
-
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
 
 
 
