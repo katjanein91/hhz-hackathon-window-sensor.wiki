@@ -40,8 +40,9 @@ This was implemented like that:
 Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
 
 ## Step 5
-Furthermore we downloaded MQTT.js, a client librarz for the MQTT protocol with>
+Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
+Therby 
 
 
 
