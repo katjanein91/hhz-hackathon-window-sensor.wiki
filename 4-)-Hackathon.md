@@ -18,7 +18,7 @@ Optional you can do a manual check with followin steps:
 * `sudo hexdump < /dev/ttyUSB0`
 
 ## Step 3
-
+To read 
 
  
 
