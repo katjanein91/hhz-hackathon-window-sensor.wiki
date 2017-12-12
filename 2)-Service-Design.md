@@ -26,7 +26,7 @@ We defined rules which causes events with our MQTT protocol:
 The connection and communication of devices with the combination of implemented rules provides following "Room Information Service for a facility manager" for example. In the following the "Value Proposition" of this service.
 
 # Value Proposition
-----------Platzhalter VP-------------
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition%20final.PNG)
 
 The Room Information Service supports the facility manager of HHZ doing his job reliable and comfortable.
 He always can be sure, if respective room is in the right status to any time, without checking it out personally. The service avoids following pains and provides following gains:
