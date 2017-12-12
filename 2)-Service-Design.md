@@ -5,7 +5,7 @@ Or the room reminds you to close the door, to protect the gadgets and staff in t
 Even better is, that the room helps you to manage its energy efficiency or even provides a comfortable room temperature for the following clases, by actions caused through sensor data.
 
 # Scenario
-------------Platzhalter Scenario--------------------
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Scenario%20final.png)
 1. Magnet sensors at windows and the door send status, if window/door is open or close.
 2. Temperature sensor send actual room temperature.
 3. Motion sensors send information about, if anybody is in the room.
