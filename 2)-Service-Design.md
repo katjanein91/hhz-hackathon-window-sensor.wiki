@@ -20,10 +20,20 @@ We defined rules which causes events with our MQTT protocol:
 * If Time > 20:00 and Window is open -> Msg: Please close the window
 * If Temp > 25°C and Window is closed -> Msg: Please open the window
 * If Temp > 27°C -> Msg: Switch off the heating system
-* If Temo < 18°C -> Msg: Switch on the heating system
+* If Temp < 18°C -> Msg: Switch on the heating system
 * If Time > 20:00 and Door is open -> Please close the door
 
 The connection and communication of devices with the combination of implemented rules provides following "Room Information Service for a facility manager" for example. In the following the "Value Proposition" of this service.
 
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition.PNG)
+
+The Room Information Service supports the facility manager of HHZ doing his job reliable and comfortable.
+He always can be sure, if respective room is in the right status to any time, without checking it out personally. The service avoids following pains and provides following gains:
+### Pains
+* Extra effort through physical check of room status like: open windows or unlocked door after class
+* Destroyed rooms caused by rain forgotten open windows
+* Waste of energy because of lights, which were not switched off
+
+### Gains
+* 
