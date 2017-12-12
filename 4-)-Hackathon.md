@@ -43,6 +43,10 @@ Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following l
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
 
+## Step 6
+Create gmx mail account 
+
+
 
 
 
