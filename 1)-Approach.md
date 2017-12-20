@@ -15,8 +15,7 @@ The following data is being evaluated therefore:
 * **Temperature** with a solar powered sensor
 * **Events** with the HHZ Google calendar
 
-
-The Room 125 are equipped with 2 window sensores 1 door sensor and 1 temperature sensor. The data of the sensores are displayed on our dashboard. 
+Based on these data sources we created a dashboard for room 125 on which the state can be checked manually. Furthermore we implemented rules which trigger a notification e.g. `if doors are open and temperature is below 20°C notify the janitor`
 
 # Organization
 
