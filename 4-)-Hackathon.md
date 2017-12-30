@@ -39,14 +39,14 @@ This was implemented like that:
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard.JPG)
 Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
 
-The calendar entry and the "action required" notification are placeholders. The calendar is currently crawled, but only used for the rule set. The janitor gets informed via email that there is some action required.
+The calendar entry and the "action required" notification are placeholders. The calendar is currently crawled, but only used for the rule set. The janitor gets informed via email what kind of action is required.
 
 ## Step 5
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
 
 ## Step 6
-Create gmx mail account 
+Create GMX mail account 
 
 
 
