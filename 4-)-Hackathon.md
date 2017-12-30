@@ -32,12 +32,14 @@ You now have a very rudimentary enocean telegram monitor, a generic switch and a
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
 ## Step 4 
-We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created.
+We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created. By using the socket.io library, the website updates itself based on different events like "window state changed", "door state changed" and the recurrent temperature information.
 ### Paper Prototype
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.PNG)
 This was implemented like that:
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard.JPG)
 Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
+
+The calendar entry and the "action required" notification are placeholders. The calendar is currently crawled, but only used for the rule set. The janitor gets informed via email that there is some action required.
 
 ## Step 5
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
@@ -60,3 +62,5 @@ Create gmx mail account
 
 ## Day 2
 * Reading data was not successfull, because the port was occupied by the FHEM -> Deactivate FHEM ( in case u installed FHEM)
+* integrating googlemail wasn't successful. The setting "allow insecure applications" was overlooked. The problem was solved by switching to another mail provider (GMX).
+* Too many test messages lead to a blocked mail account
