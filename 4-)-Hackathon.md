@@ -46,7 +46,7 @@ Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
 
 ## Step 6
-Create GMX mail account 
+To notify the Janitor, first of all we had to setup a mail account. We chose GMX as the provider as it was fairly easy to set up an account and call it from our javascript code. Therefor we had to specify the SMTP server including its port as well as our credentials. Due to a too high frequency of our test messages our account was suspected of spam and GMX blocked it. For the presentation another account was created. For productive usage an own SMTP server is recommended. 
 
 
 
