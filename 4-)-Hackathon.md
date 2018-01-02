@@ -33,7 +33,7 @@ You can now edit webapp/index.html to create your very own personal home automat
  
 ## Step 4 
 We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created. By using the socket.io library, the website can be udpated without being reloaded. Therefor two events were defined in the server: 
-* **init:** After the dashboard is loaded the current known sensor data is being called from the server.
+* **init:** After the dashboard is loaded the current known sensor data is being called from the server to display the temperature and state of the windows and the door. 
 * **knownData:** Everytime the server receives an EnOcean telegram it gets parsed. If the the data is from a registered sensor, the data is forwarded to the dashboard without further differentiation. The dashboard differentiates between window, door and temperature data and updates itself accordingly. The DOM-Elements are udpated by jQuery statements.
 
 
