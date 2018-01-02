@@ -45,6 +45,16 @@ The calendar entry and the "action required" notification are placeholders. The 
 By using the socket.io library, the website can be udpated without being reloaded. Therefor two events were defined in the server: 
 * **init:** After the dashboard is loaded the current known sensor data is being called from the server to display the temperature and state of the windows and the door. 
 * **knownData:** Everytime the server receives an EnOcean telegram it gets parsed. If the the data is from a registered sensor, the data is forwarded to the dashboard without further differentiation. The dashboard differentiates between window, door and temperature data and updates itself accordingly. The DOM-Elements are udpated by jQuery statements.
+`		var diffSensors = function(title, val){
+			if(title.startsWith("door")){
+				 updateDoor(val);
+			}
+			if(title.startsWith("window")){
+				updateWindow(title, val)
+			}
+			if(title.startsWith("temperatur")){
+				updateTemp(val);
+			}`
 
 
 ## Step 5
