@@ -32,10 +32,7 @@ You now have a very rudimentary enocean telegram monitor, a generic switch and a
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
 ## Step 4 
-We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created. By using the socket.io library, the website can be udpated without being reloaded. Therefor two events were defined in the server: 
-* **init:** After the dashboard is loaded the current known sensor data is being called from the server to display the temperature and state of the windows and the door. 
-* **knownData:** Everytime the server receives an EnOcean telegram it gets parsed. If the the data is from a registered sensor, the data is forwarded to the dashboard without further differentiation. The dashboard differentiates between window, door and temperature data and updates itself accordingly. The DOM-Elements are udpated by jQuery statements.
-
+We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created.
 
 ### Paper Prototype
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.PNG)
@@ -44,6 +41,11 @@ This was implemented like that:
 Our Dashboard can be opened from [HHZ](http://www.hhz.de/home/) with following link: [Enocean Home Controller](http://192.168.0.39:3001/)
 
 The calendar entry and the "action required" notification are placeholders. The calendar is currently crawled, but only used for the rule set. The janitor gets informed via email what kind of action is required.
+
+By using the socket.io library, the website can be udpated without being reloaded. Therefor two events were defined in the server: 
+* **init:** After the dashboard is loaded the current known sensor data is being called from the server to display the temperature and state of the windows and the door. 
+* **knownData:** Everytime the server receives an EnOcean telegram it gets parsed. If the the data is from a registered sensor, the data is forwarded to the dashboard without further differentiation. The dashboard differentiates between window, door and temperature data and updates itself accordingly. The DOM-Elements are udpated by jQuery statements.
+
 
 ## Step 5
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
