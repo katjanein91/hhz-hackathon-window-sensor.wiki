@@ -17,7 +17,7 @@ Optional you can do a manual check with followin steps:
 * `sudo stty -F /dev/ttyUSB0 57600`
 * `sudo hexdump < /dev/ttyUSB0`
 
-## Step 3 Install node enocean server template
+## Step 3 Install node EnOcean server template
 We downloaded a template for a full enocean home auotmation server by cloning following repository:
 * `https://github.com/Holger-Will/node-enocean-server-template.git`
 than
@@ -31,7 +31,7 @@ than
 You now have a very rudimentary enocean telegram monitor, a generic switch and a generic dimmer.
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
-## Step 4 
+## Step 4 Create HTML Dashboard
 We created a Dashboard with HTML ans CSS to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created.
 
 ### Paper Prototype
@@ -46,11 +46,11 @@ By using the socket.io library, the website can be udpated without being reloade
 * **init:** After the dashboard is loaded the current known sensor data is being called from the server to display the temperature and state of the windows and the door. 
 * **knownData:** Everytime the server receives an EnOcean telegram it gets parsed. If the the data is from a registered sensor, the data is forwarded to the dashboard without further differentiation. The dashboard differentiates between window, door and temperature data and updates itself accordingly. The DOM-Elements are udpated by jQuery statements.
 
-## Step 5
+## Step 5 Implement MQTT
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
 
-## Step 6
+## Step 6 Implement mail notification
 To notify the Janitor, first of all we had to setup a mail account. We chose GMX as the provider as it was fairly easy to set up an account and call it from our javascript code. Therefor we had to specify the SMTP server including its port as well as our credentials. Due to a too high frequency of our test messages our account was suspected of spam and GMX blocked it. For the presentation another account was created. For productive usage an own SMTP server is recommended. 
 
 
