@@ -63,6 +63,6 @@ To notify the Janitor, first of all we had to setup a mail account. We chose GMX
 * Reading temperature data was hard, because of missing description of respecting node js modul
 
 ## Day 2
-* Reading data was not successfull, because the port was occupied by the FHEM -> Deactivate FHEM ( in case u installed FHEM)
+* Reading data was not successful, because the port was occupied by FHEM -> Deactivate FHEM ( in case you've installed FHEM)
 * integrating googlemail wasn't successful. The setting "allow insecure applications" was overlooked. The problem was solved by switching to another mail provider (GMX).
 * Too many test messages lead to a blocked mail account
