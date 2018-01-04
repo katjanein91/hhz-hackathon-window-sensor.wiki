@@ -14,6 +14,9 @@ Even better is, that the room helps you to manage its energy efficiency or even 
 Over a Raspberry Pi 3 and an USB gateway the data will be shown in a dashboard on a website.
 Send information in combination with some conditions will trigger actions like, send email notifications to facility manager to close the door and the windows, when they are open and no motion data is sent. This is one of many use cases, where the facility manager will be triggered by these information and conditions to do an action. In the following possible conditions, which trigger an action are summarized as rules.
 
+# Rules
+Temp. < 20 and Window is open 
+
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition%20final.PNG)
 
