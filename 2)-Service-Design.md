@@ -14,18 +14,6 @@ Even better is, that the room helps you to manage its energy efficiency or even 
 Over a Raspberry Pi 3 and an USB gateway the data will be shown in a dashboard on a website.
 Send information in combination with some conditions will trigger actions like, send email notifications to facility manager to close the door and the windows, when they are open and no motion data is sent. This is one of many use cases, where the facility manager will be triggered by these information and conditions to do an action. In the following possible conditions, which trigger an action are summarized as rules.
 
-TODO Edit Rules
-# Rules
-We defined rules which causes events with our MQTT protocol:
-* If Temperature < 20°C and Window is open -> Msg: Please close the window
-* If Time > 20:00 and Window is open -> Msg: Please close the window
-* If Temp > 25°C and Window is closed -> Msg: Please open the window
-* If Temp > 27°C -> Msg: Switch off the heating system
-* If Temp < 18°C -> Msg: Switch on the heating system
-* If Time > 20:00 and Door is open -> Please close the door
-
-The connection and communication of devices with the combination of implemented rules provides following "Room Information Service for a facility manager" for example. In the following the "Value Proposition" of this service.
-
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition%20final.PNG)
 
