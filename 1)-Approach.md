@@ -49,7 +49,7 @@ At the first hackathon day we start with a brainstorming about how to realize ou
 
 During the hackathon appeared challenges were been discussed and solved together. Working side by side in one office enabled us to discuss problems and find solutions without any delays.
 
-## Dokumentation
+## Documentation
 During the hackathon we created a own github repository to document our results and the hole project. After the hackathon we finalized our documentation content and distribute the chapters to the respective team member to document.
 
 The communication outside the hackathon happend over a WhatsApp group, which facilitated the agreement between the team members.
