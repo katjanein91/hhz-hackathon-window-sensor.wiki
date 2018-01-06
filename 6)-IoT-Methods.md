@@ -1,7 +1,7 @@
 # Development Method
 
 # Design Principles
-## Invisibility:
+### Invisibility:
  The infrastrucutre of our window-, door- and temperature sensores are not visible. The user do not have to use any other technoligies. The technology works at the background.
 ## Metaphors:
 The e-mail request to close or open the window or the door which is send automatically simulates a user requesting the service of the janitor. The janitor is not able to differ between a manual from the user initated or automatical initiated request.
