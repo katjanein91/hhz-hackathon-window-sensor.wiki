@@ -1,5 +1,4 @@
 # Team
-
 * Tim Spannagel
 * Tiemo Bang
 * Mhemetcan Korkmaz
