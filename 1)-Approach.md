@@ -32,7 +32,7 @@ In the preparation phase two online meetings were organized.
 In the first online meeting we discussed about possible service ideas to realize the overall aim of the IoT course. Therefore each team member searched some ideas, which where discussed in the online meeting. After brainstorming and discussions we determined to realize described idea in the top.
 
 For a good organization of ideas sampling or definition of todos we create a trello board.
-![](hhz-hackathon-window-sensor/images/Trello.PNG)
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Trello.PNG)
 
 
 ## Hackathon
