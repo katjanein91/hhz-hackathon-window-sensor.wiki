@@ -16,14 +16,27 @@ The following data is being evaluated therefore:
 
 Based on these data sources we created a dashboard for room 125 at the Herman Hollerith Centre on which the state can be checked manually. Furthermore we implemented rules which trigger a notification e.g. `if doors are open and temperature is below 20°C notify the janitor`.
 
-# Benefit for janitor
+## Benefit for janitor
 * Support at preparation and postprocessing of the room
 * Reliability of target state of the room
 
-# Benefit for students and professors
+## Benefit for students and professors
 * Well prepared room (room temperature etc.)
 * No unintendend interruption of classes
 
 # Organization
+The project consist of following three phases to achieve the goal our team has set.
+
+## Preparation
+In the preparation phase two online meetings were organized.
+In the first online meeting we discussed about possible service ideas to realize the overall aim of the IoT course. Therefore each team member searched some ideas, which where discussed in the online meeting. After brainstorming and discussions we determined to realize described idea in the top.
+
+For a good organization of ideas sampling or definition of todos we create a trello board.
+
+
+
+## Hackathon
+
+## Dokumentation
 
 
