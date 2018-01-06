@@ -1,4 +1,10 @@
-# Development Method
+# Hackathon
+
+# Living Lab
+### Co-Creation:
+### Exploration:
+### Experimentation:
+### Evaluation:
 
 # Design Principles
 ### Invisibility:
