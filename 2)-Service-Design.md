@@ -15,8 +15,13 @@ Over a Raspberry Pi 3 and an USB gateway the data will be shown in a dashboard o
 Send information in combination with some conditions will trigger actions like, send email notifications to facility manager to close the door and the windows, when they are open and no motion data is sent. This is one of many use cases, where the facility manager will be triggered by these information and conditions to do an action. In the following possible conditions, which trigger an action are summarized as rules.
 
 # Rules
-* If Temperature < 20°C and Window is open -> Msg: Please close the window
-* **TODO**
+Here are some example rules which can easily be customized.
+* If temperature < 20°C and window is open -> Msg: Please close the window
+* If temperature > 25°C and heating is on -> Msg: Please turn of the heating
+* If time later than 21 am and door is open -> Msg: Please close the door
+* If no motion in the room and the lights are on -> Msg: Please turn off the lights
+
+These are some possible rules, which supports the janitor by his job. Without these rules and the automatically triggered notification actions, he had to check personally if these rules were complied.
 
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition%20final.PNG)
