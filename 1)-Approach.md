@@ -31,12 +31,26 @@ The project consist of following three phases to achieve the goal our team has s
 In the preparation phase two online meetings were organized.
 In the first online meeting we discussed about possible service ideas to realize the overall aim of the IoT course. Therefore each team member searched some ideas, which where discussed in the online meeting. After brainstorming and discussions we determined to realize described idea in the top.
 
-For a good organization of ideas sampling or definition of todos we create a trello board.
+For a good organization of ideas sampling or definition of todos we create a trello board which we structured like a KANBAN system.
+
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Trello.PNG)
 
-
 ## Hackathon
+Same trello board were also used while hackathon. The MVP of the service idea were produced in two hackathon days in one office at the HHZ.
+At the first hackathon day we start with a brainstorming about how to realize our idea. After definition a project plan and distribution of concrete tasks to each team member we start to work side by side. Appropriate the knowledge and expertise of each team member two teams were build which had following responsibilities.
+
+### Technical Team
+Tiemo: Implementation of Backend
+Tim: Implementation of Frontend
+
+### Administrative Team
+Katja: Research, IT-Architecture
+Mehmet: Service Design, Presentation 
+
+During the hackathon appeared challenges were been discussed and solved together. Working side by side in one office enabled us to discuss problems and find solutions without any delays.
 
 ## Dokumentation
+During the hackathon we created a own github repository to document our results and the hole project. After the hackathon we finalized our documentation content and distribute the chapters to the respective team member to document.
 
+The communication outside the hackathon happend over a WhatsApp group, which facilitated the agreement between the team members.
 
