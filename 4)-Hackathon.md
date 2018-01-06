@@ -55,23 +55,7 @@ To notify the Janitor, first of all we had to setup a mail account. We chose GMX
 
 * `npm install nodemailer --save`
 
- Therefor we had to specify the SMTP server including its port as well as our credentials. Due to a too high frequency of our test messages our account was suspected of spam and GMX blocked it. For the presentation another account was created. For productive usage an own SMTP server is recommended. 
-
-
-`// create reusable transporter object using the default SMTP transport`
-`var transporter = nodemailer.createTransport({`
-`	host: 'mail.gmx.com',`
-`	port: 587,`
-`	tls: {`
-`		ciphers:'SSLv3',`
-`		rejectUnauthorized: false`
-`	},`
-`	debug:true,`
-`	auth: {`
-`		user: 'hhz_raum125@gmx.de',`
-`		pass: ''`
-`	}`
-`});`
+ Therefor we had to specify the SMTP server including its port as well as our credentials. Due to a too high frequency of our test messages our account was suspected of spam and GMX blocked it. For the presentation another account was created. 
 
 
 # Problems
