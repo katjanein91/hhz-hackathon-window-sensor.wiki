@@ -40,12 +40,12 @@ Same trello board were also used while hackathon. The MVP of the service idea we
 At the first hackathon day we start with a brainstorming about how to realize our idea. After definition a project plan and distribution of concrete tasks to each team member we start to work side by side. Appropriate the knowledge and expertise of each team member two teams were build which had following responsibilities.
 
 ### Technical Team
-Tiemo: Implementation of Backend <br>
-Tim: Implementation of Frontend
+Tiemo Bang: Implementation of Backend <br>
+Tim Spannagel: Implementation of Frontend
 
 ### Administrative Team
-Katja: Research, IT-Architecture <br>
-Mehmet: Service Design, Presentation 
+Katja Haase: Research, IT-Architecture <br>
+Mehmetcan Korkmaz: Service Design, Presentation 
 
 During the hackathon appeared challenges were been discussed and solved together. Working side by side in one office enabled us to discuss problems and find solutions without any delays.
 
