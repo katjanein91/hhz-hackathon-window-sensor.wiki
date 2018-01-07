@@ -1,4 +1,5 @@
 # Architecture
+This chapter describes our used hardware, the architecture and the IoT-Platform functionality of our project.
 
 ## Used Hardware
 
