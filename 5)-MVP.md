@@ -13,6 +13,8 @@ For illustration that hole workflow works we implemented a single simple rule:
 
 By using a smartphone, where the email account is registered, the janitor easily can be notified, when the room does not have its normal state.
 
-This minimum viable product can simply be customized an be extended with more rules like described in chapters "Service Design" and "Outlook"
+This minimum viable product can simply be customized an be extended with more appointed sensors and rules like described in chapters "Service Design" and "Outlook".
+
+
 
 
