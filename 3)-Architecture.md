@@ -1,6 +1,8 @@
 # Architecture
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
 
+BESCHREIBUNG!!(TODO)
+
 # Used Hardware
 
 * **Controller**: Raspberry Pi 3 Model B
