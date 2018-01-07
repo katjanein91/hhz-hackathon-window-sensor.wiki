@@ -4,7 +4,8 @@ The project is implemented in our IoT-Hackerthon at the [HHZ](http://www.hhz.de/
 # Living Lab
 ### Co-Creation: 
 During two brainstorming sessions via Skype, we discussed different ideas how to improve the working and learning environment for our professors and students.
-### Exploration: After collecting all ideas we discussed and created the MVP and 
+### Exploration: 
+After collecting all ideas we discussed and created the MVP and 
 ### Experimentation:
 ### Evaluation:
 
