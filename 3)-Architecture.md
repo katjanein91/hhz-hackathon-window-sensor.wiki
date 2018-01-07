@@ -23,10 +23,9 @@ All window, door and temperature sensores are integrated directly. Students, pro
 The  business rules of our IoT solution are described and defined in chapter 2) Service Design . The rules are implemented with NodeJS and runs on the Rasperry Pi. If the condition matches with the sensore data an email will be send automatically to the janitor.
 
 ### Process Engine:
- The correct sequence of process steps is ensured by using automations that only trigger when certain conditions are fulfilled.
+
 
 ### Data Service Integration:
-Our solution considers real-world data sensors as well as social sensors (user input) from several sources, namely the web site and via Telegram. This multi-sided input enables flexible access and high convenience for the users as well as a sophisticated scoring.
 
 
 
