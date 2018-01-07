@@ -9,3 +9,4 @@ Due to the limited time of our 2-Day-Hackathon there are a few open items remain
   5.  If Time > 20:00 and Door is open -> Please close the door
 * Equip every other room of the building with sensors
 * Extend our existing Dashboard with further sensor data
+* Implement a app with push-notifications
