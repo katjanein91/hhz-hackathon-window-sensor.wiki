@@ -32,7 +32,7 @@ You now have a very rudimentary enocean telegram monitor, a generic switch and a
 You can now edit webapp/index.html to create your very own personal home automation controller.
  
 ## Step 4 Create HTML Dashboard
-We created a Dashboard with HTML,CSS and JavaScript/jQuery to display relevant data like Temerature and if the Door or Window is open or closed. After short brain storming a concept how the dashboard should like look was created.
+We created a Dashboard with HTML,CSS and JavaScript/jQuery to display relevant data like temerature and if the door or window is open or closed. After short brain storming a concept how the dashboard should like look was created.
 
 ### Paper Prototype
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Dashboard%20Paperprototype.PNG)
@@ -53,7 +53,7 @@ Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 As MQTT-broker we could use the existing broker from another project at the HHZ with a similar scope. They can now subscribe to our published events. 
 
 ## Step 6 Implement mail notification
-To notify the Janitor, first of all we had to setup a mail account. We chose GMX as the provider as it was fairly easy to set up an account and call it from our javascript code via nodemailer.
+To notify the janitor, first of all we had to setup a mail account. We chose GMX as the provider as it was fairly easy to set up an account and call it from our javascript code via nodemailer.
 
 * `npm install nodemailer --save`
 
