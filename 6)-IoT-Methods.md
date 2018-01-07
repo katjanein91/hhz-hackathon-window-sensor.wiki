@@ -1,4 +1,5 @@
 # Hackathon
+The project is implemented in our IoT-Hackerthon at the [HHZ](http://www.hhz.de/home/) in Böblingen. The hackerthon was part of our IoT-Lecture. In fact, the hackerthon took two days  where four students worked together on that project. Everyone was responsible for a specific task. If any problems came up, everyone contributed an approach to solve the problem. The hardware was provided from the HHZ and we were allowed to attach the sensor and work together in Room 125 of the building. 
 
 # Living Lab
 ### Co-Creation:
