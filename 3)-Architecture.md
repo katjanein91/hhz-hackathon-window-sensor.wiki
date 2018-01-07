@@ -17,9 +17,10 @@
 Core functionality of an IoT Platform are described below:
 
 ### Device Management:
-All window, door and temperature sensores are integrated directly. Students, professors or the janitor have access to our dashboard via our IP-adress(192.168.0.39) at the [HHZ](http://www.hhz.de/home/) in Böblingen. The dashboard is responsive, so it can be displayed on other devices like smartphones or tablets. Other devices can easily be integrated.
+All window, door and temperature sensores are integrated directly. Students, professors or the janitor have access to our dashboard via our IP-adress(192.168.0.39) at the [HHZ](http://www.hhz.de/home/) in Böblingen. The dashboard is responsive, so it can be displayed on other devices like smartphones or tablets. Other devices can be easil integrated.
 
 ### Business Rules:
+
 The business rules of our IoT solution are split into Telegram-related rules (like reacting to user commands received by the Telegram bot) and other logic. Telegram-related rules are handled in a Python script that runs on the Raspberry Pi, whereas all other business rules are defined in the automations.yaml file and processed in Home Assistant.
 
 ### Process Engine:
