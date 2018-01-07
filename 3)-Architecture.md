@@ -14,9 +14,10 @@
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
 
 ## IoT Platform core funktionality
-Our solution matches the typical architecture of an IoT Platform. Core Elements of an IoT Platform are:
+Core functionality of an IoT Platform are described below:
 
 ### Device Management:
+All window, door and temperature sensores are integrated directly. Students, professors or the janitor have access to our dashboard via our IP-adress(192.168.0.39) at the [HHZ](http://www.hhz.de/home/) in Böblingen. T
 Home Assistant is the central node for all involved devices. All sensors and the Philips Hue are integrated directly, while mobile devices of students and lecturers are integrated via the Home Assistant REST API and the Telegram / web site frontend. New devices can easily be integrated.
 
 ### Business Rules:
