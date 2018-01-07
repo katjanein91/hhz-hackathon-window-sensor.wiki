@@ -7,8 +7,11 @@ During two brainstorming sessions via Skype, we discussed different ideas how to
 ### Exploration: 
 After collecting all ideas we discussed and created the MVP and we prepared our paper prototype how our dashboard should look like at the end of the hackerthon.
 ### Experimentation: 
-In room 125 at [HHZ](http://www.hhz.de/home/) the MVP was implemented as a living lab. We defined a few rules to provide a service which is presented at the last day of the hackerthon.
+In room 125 at [HHZ](http://www.hhz.de/home/) the MVP was implemented as a living lab. We defined a few rules to provide a service which was presented at the last day of the hackerthon to all hackerthon teams.
 ### Evaluation:
+After a test phase over a certain period an evaluate of the service by students, professors and the janitor is possible.
+Further suggestions of improvements can help to increase a better work and learn environment and may enhance our service. 
+
 
 # Design Principles
 ### Invisibility:
