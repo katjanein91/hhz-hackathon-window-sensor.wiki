@@ -12,7 +12,7 @@ Even better is, that the room helps you to manage its energy efficiency or even 
 4. Light sensors send information about, if any lights are on.
 
 Over a Raspberry Pi 3 and an USB gateway the data will be shown in a dashboard on a website.
-Send information in combination with some conditions will trigger actions like, send email notifications to facility manager to close the door and the windows, when they are open and no motion data is sent. This is one of many use cases, where the facility manager will be triggered by these information and conditions to do an action. In the following possible conditions, which trigger an action are summarized as rules.
+Send information in combination with some conditions will trigger actions like, send email notifications to janitor to close the door and the windows, when they are open and no motion data is sent. This is one of many use cases, where the janitor will be triggered by these information and conditions to do an action. In the following possible conditions, which trigger an action are summarized as rules.
 
 # Rules
 Here are some example rules which can easily be customized.
@@ -26,7 +26,7 @@ These are some possible rules, which supports the janitor by his job. Without th
 # Value Proposition
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Value%20Proposition%20final.PNG)
 
-The Room Information Service supports the facility manager of HHZ doing his job reliable and comfortable.
+The Room Information Service supports the janitor of HHZ doing his job reliable and comfortable.
 He always can be sure, if respective room is in the right status to any time, without checking it out personally. The service avoids following pains and provides following gains:
 ### Pains
 * Extra effort through physical check of room status like: open windows or unlocked door after class
