@@ -50,6 +50,8 @@ By using the socket.io library, the website can be udpated without being reloade
 Furthermore we downloaded MQTT.js, a client library for the MQTT protocol with:
 * `npm install mqtt --save`
 
+As MQTT-broker we could use the existing broker from another project at the HHZ with a similar scope. They can now subscribe to our published events. 
+
 ## Step 6 Implement mail notification
 To notify the Janitor, first of all we had to setup a mail account. We chose GMX as the provider as it was fairly easy to set up an account and call it from our javascript code via nodemailer.
 
