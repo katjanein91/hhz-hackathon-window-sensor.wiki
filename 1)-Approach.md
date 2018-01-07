@@ -7,7 +7,7 @@
 # Goal
 The overall aim of the project is to create an environment with things communicating with each other to support professors at teaching and students at learning.
 
-The Project goal is to provide a service for the janitor of [Herman Hollerith Centre](http://www.hhz.de/master/services-computing/) that informs about the state of a room and if any action is required.
+The project goal is to provide a service for the janitor of [Herman Hollerith Centre](http://www.hhz.de/master/services-computing/) that informs about the state of a room and if any action is required.
 
 The following data is being evaluated therefore:
 * **Window** state with magnetic, solar powered sensors
