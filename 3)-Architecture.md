@@ -20,7 +20,7 @@ Core functionality of an IoT Platform are described below:
 All window, door and temperature sensores are integrated directly. Students, professors or the janitor have access to our dashboard via our IP-adress(192.168.0.39) at the [HHZ](http://www.hhz.de/home/) in Böblingen. The dashboard is responsive, so it can be displayed on other devices like smartphones or tablets. Other devices can be easil integrated.
 
 ### Business Rules:
-The  business rules of our IoT solution are described and defined in chapter two [Rules](https://github.com/katjanein91/hhz-hackathon-window-sensor/wiki/2). The rules are implemented with NodeJS and runs on the Rasperry Pi. If the condition matches with the sensore data an email will be send automatically to the janitor.
+The  business rules of our IoT solution are described and defined in chapter 2) Service Design . The rules are implemented with NodeJS and runs on the Rasperry Pi. If the condition matches with the sensore data an email will be send automatically to the janitor.
 
 ### Process Engine:
  The correct sequence of process steps is ensured by using automations that only trigger when certain conditions are fulfilled.
