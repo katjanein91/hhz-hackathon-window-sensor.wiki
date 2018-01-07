@@ -1,13 +1,13 @@
 # Hackathon
-The project is implemented in our IoT-Hackerthon at the [HHZ](http://www.hhz.de/home/) in Böblingen. The hackerthon was part of our IoT-Lecture. In fact, the hackerthon took two days  where four students worked together on that project. Everyone was responsible for a specific task. If any problems came up, everyone contributed an approach to solve the problem. The hardware was provided from the HHZ and we were allowed to attach the sensor and work together in Room 125 of the building. 
+The project is implemented in our IoT-Hackathon at the [HHZ](http://www.hhz.de/home/) in Böblingen. The hackathon was part of our IoT-Lecture. In fact, the hackathon took two days  where four students worked together on that project. Everyone was responsible for a specific task. If any problems came up, everyone contributed an approach to solve the problem. The hardware was provided from the HHZ and we were allowed to attach the sensor and work together in Room 125 of the building. 
 
 # Living Lab
 ### Co-Creation: 
 During two brainstorming sessions via Skype, we discussed different ideas how to improve the working and learning environment for our professors and students.
 ### Exploration: 
-After collecting all ideas we discussed and created the MVP and we prepared our paper prototype how our dashboard should look like at the end of the hackerthon.
+After collecting all ideas we discussed and created the MVP and we prepared our paper prototype how our dashboard should look like at the end of the hackathon.
 ### Experimentation: 
-In room 125 at [HHZ](http://www.hhz.de/home/) the MVP was implemented as a living lab. We defined a few rules to provide a service which was presented at the last day of the hackerthon to all hackerthon teams.
+In room 125 at [HHZ](http://www.hhz.de/home/) the MVP was implemented as a living lab. We defined a few rules to provide a service which was presented at the last day of the hackathon to all hackathon teams.
 ### Evaluation:
 After a test phase over a certain period an evaluate of the service by students, professors and the janitor is possible.
 Further suggestions of improvements can help to increase a better work and learn environment and may enhance our service. 
