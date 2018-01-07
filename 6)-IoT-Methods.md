@@ -5,8 +5,9 @@ The project is implemented in our IoT-Hackerthon at the [HHZ](http://www.hhz.de/
 ### Co-Creation: 
 During two brainstorming sessions via Skype, we discussed different ideas how to improve the working and learning environment for our professors and students.
 ### Exploration: 
-After collecting all ideas we discussed and created the MVP and 
-### Experimentation:
+After collecting all ideas we discussed and created the MVP and we prepared our paper prototype how our dashboard should look like at the end of the hackerthon.
+### Experimentation: 
+In room 125 at [HHZ](http://www.hhz.de/home/) the MVP was implemented as a living lab. We defined a few rules to provide a service which is presented at the last day of the hackerthon.
 ### Evaluation:
 
 # Design Principles
