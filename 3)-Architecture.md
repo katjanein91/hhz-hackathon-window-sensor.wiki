@@ -1,9 +1,6 @@
 # Architecture
-![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
 
-BESCHREIBUNG!!(TODO)
-
-# Used Hardware
+## Used Hardware
 
 * **Controller**: Raspberry Pi 3 Model B
 
@@ -14,6 +11,12 @@ BESCHREIBUNG!!(TODO)
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/WindorDoorSensor.jpg)
 * **Temperature sensore**: NodOn-STP - 2-1-03 EnOcean-Sensor
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Temperatursensor.jpg)
+
+##Architecture
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
+
+##IoT Platform core funktionality
+
 
 
 
