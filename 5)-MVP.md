@@ -5,7 +5,7 @@ The minimum viable product of our "Room Information Service" idea showing in the
 * HTML Dashboard for display the room state
 * Email account to get the action notifications via email
 
-At the end of the two days hackathon we succeeded to implement the core functions of our service.
+At the end of the two days hackathon we succeeded to implement the core functions of our service: <br>
 Receive Sensor Data --> Display Sensor Data in a Dashboard --> Realize an automatically notification service
 
 For illustration that hole workflow works we implemented a single simple rule:
