@@ -1,6 +1,6 @@
 Due to the limited time of our 2-Day-Hackathon there are a few open items remaining:
 
-* Extend our service by integrating our google lecture calender (e.g. sending an e-mail if the lecture is done but the windows are still open)
+* Extend our dashboard with data of our integrated google lecture calender 
 * Extend our existing Dashboard with further sensor data like motion and light sensor data
 * Implement a few more rules like: 
   1.  If Time > 20:00 and Window is open -> Msg: Please close the window
