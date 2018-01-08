@@ -20,6 +20,7 @@ Here are some example rules which can easily be customized.
 * If temperature > 25°C and heating is on -> Msg: Please turn of the heating
 * If time later than 21 am and door is open -> Msg: Please close the door
 * If no motion in the room and the lights are on -> Msg: Please turn off the lights
+* If time > last event of HHZ google calender and window or door is open -> Msg: Please close window/door
 
 These are some possible rules, which supports the janitor by his job. Without these rules and the automatically triggered notification actions, he had to check personally if these rules were complied.
 
