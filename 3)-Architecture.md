@@ -26,7 +26,9 @@ The  business rules of our IoT solution are described and defined in chapter 2) 
 An e-mail will be send automatically when certain conditions are fullfilles and the sensor data matches with our defined rules.
 
 ### Data Service Integration:
-Our window, door and temperature real-world data sensors are considered in our project. In future other services can be integrated e.g. the lecture google calender and every other sensor data of the building can be integrated with their serivices and/or our rules can be extended. An app can be also implemented that informs the janitor or other responsible persons of the [HHZ](http://www.hhz.de/home/) with push-notifications instead of using the dashboard or sending an e-mail.
+Our window, door and temperature real-world data sensors and the lecture google calender are considered in our project this leads to a process of sending an email to the janitor automatically and display all informations on our dashboard. 
+Data, networking,processes and the connection to the internet makes our project to a real IoT-project.
+In future other services can be integrated e.g. every other sensor data of the building from other projects can be involved to our solution with their serivices and/or our rules can be extended. An app can be also implemented that informs the janitor or other responsible persons of the [HHZ](http://www.hhz.de/home/) with push-notifications instead of using the dashboard or sending an e-mail.
 
 
 
