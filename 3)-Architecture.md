@@ -11,7 +11,7 @@
 ![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Temperatursensor.jpg)
 
 ## Architecture
-![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-Architectur.jpg)
+![](https://github.com/katjanein91/hhz-hackathon-window-sensor/blob/master/images/Hackerthon-ArchitecturnNew.jpg)
 
 ## IoT Platform core funktionality
 Core functionality of an IoT Platform are described below:
